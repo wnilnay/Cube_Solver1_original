@@ -1,0 +1,30 @@
+"Python": {
+    "send": [
+      {
+        "Title": "Color",
+        "Data": "Color String"
+      },
+      {
+        "Title": "next",
+        "Data": ""
+      },
+      {
+        "Title": "end",
+        "Data": ""
+      },
+      {
+        "Title": "EndTestMotorMode",
+        "Data": ""
+      },
+      {
+        "Title": "CoordinateSetting",
+        "Data": 
+        {
+            "xCoordinate_of_UpperLeft":"value",
+            "yCoordinate_of_UpperLeft":"value",
+            "xCoordinate_of_LowerRight":"value",
+            "yCoordinate_of_LowerRight":"value"
+        }
+      }
+    ]
+  }
